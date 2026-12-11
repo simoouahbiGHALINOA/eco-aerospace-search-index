@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-aerospace-search-index",
+  "iv": "eJNj_8PWFTluHvb-",
+  "authTag": "VG6X69ET5dBbFPuakA_LzQ",
+  "ciphertext": "wGG1PnJ9Lx4a6OOgU3VZQL9AQaa5bup9zDYg-vxznUIJAgim_tJPSSQ8E0DgqB32mcbypyGUEBpJtRnz9SZTe-74jxyqELJwxoq81awT5plb_cUe0JaoGX5ZwPi28_vgnckmRniUglkHm340MXKZKiBWJXoQjrq6lM3Ylslj7IUl2gSWTTkPaxl6oCIcVl-NHrMUMWUAd3M7CeGmC4AVl0Yb4150N24jZn3r-AHIwz7RKUrA3JVBW0Rupu8AAm3PloZKruxm_pWdinpMTvHTiJ_5CUKuohX6yc-t0Uy3jNvwQSPs-Jz4VNEJTtKL6kJy9APvHCsi_tQOOO9Ro3qcs9547TT9TQ6ZY7Rx0Zv4zJoNtB_eyqJ-B8Cr_l9IAAtc8c86h2V5sPV0f-vMfEc0bqHznWfJU9l2jBq8uLwW7i04eaV3noHmZdCYFo4zVXFj3d0NpiuFJsc5vpbTcpDA_VXAN65gVrdUg3byEhptvWlDLtbWCldK9uZ9-CFrVGWtpdnSNl4E7fA7Yb3lWzxCgJRCmt1ZN3ZeoCVYA_0PqCR_lRIMz6kiHY4_0I1A-mV8IR5ZFMSR11xHEcgNYLan6IK7LTJYW9U9AC9PPJmqcyZDhi4WmLiA2Up1Ha7QN7eqcNCvgmzckZsT50YQYdfSjUMBJvYwo1YYZ-MqOBnWTrx15ppZLdQ5xym6wlcCGuSGZ6ptqh7wQcytDMh_bnKd8ey0PY74f-Elvq1iL6BotOJgtS0CEEOgeXnnQ_9OWQ005ZgWMQ",
+  "encryptedAt": "2026-12-11T04:57:10.146Z"
+}
